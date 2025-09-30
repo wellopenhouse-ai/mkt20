@@ -1,0 +1,67 @@
+{
+  "GOOGLE_API_KEY": {
+    "keys": [
+      {
+        "key": "test-google-key-1",
+        "isActive": true,
+        "lastUsed": "2025-09-30T18:59:41.551Z",
+        "errorCount": 0,
+        "dailyUsage": 0,
+        "lastResetDate": "Tue Sep 30 2025"
+      }
+    ],
+    "currentIndex": 0,
+    "maxErrorsBeforeRotation": 3,
+    "dailyLimit": 1000
+  },
+  "GEMINI_API_KEY": {
+    "keys": [
+      {
+        "key": "test-key-1",
+        "isActive": true,
+        "lastUsed": "2025-09-30T18:59:41.551Z",
+        "errorCount": 0,
+        "dailyUsage": 0,
+        "lastResetDate": "Tue Sep 30 2025"
+      },
+      {
+        "key": "test-key-2",
+        "isActive": true,
+        "lastUsed": "2025-09-30T18:59:41.551Z",
+        "errorCount": 0,
+        "dailyUsage": 0,
+        "lastResetDate": "Tue Sep 30 2025"
+      }
+    ],
+    "currentIndex": 0,
+    "maxErrorsBeforeRotation": 3,
+    "dailyLimit": 1000
+  },
+  "OPENROUTER_API_KEY": {
+    "keys": [
+      {
+        "key": "test-openrouter-key-1",
+        "isActive": true,
+        "lastUsed": "2025-09-30T18:59:41.551Z",
+        "errorCount": 0,
+        "dailyUsage": 0,
+        "lastResetDate": "Tue Sep 30 2025"
+      }
+    ],
+    "currentIndex": 0,
+    "maxErrorsBeforeRotation": 3,
+    "dailyLimit": 1000
+  },
+  "FACEBOOK_CLIENT_SECRET": {
+    "keys": [],
+    "currentIndex": 0,
+    "maxErrorsBeforeRotation": 3,
+    "dailyLimit": 1000
+  },
+  "GOOGLE_CLIENT_SECRET": {
+    "keys": [],
+    "currentIndex": 0,
+    "maxErrorsBeforeRotation": 3,
+    "dailyLimit": 1000
+  }
+}

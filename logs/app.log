@@ -1,0 +1,3184 @@
+[2025-09-30T19:06:20.143Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:06:20.148Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:06:20.149Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:06:20.149Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:06:20.149Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:06:20.149Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:06:20.152Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:06:25.661Z] INFO    [HEALTH         ] Health check solicitado
+[2025-09-30T19:06:25.665Z] INFO    [HTTP           ] GET /health - 200 (4ms)
+{
+  "method": "GET",
+  "url": "/health",
+  "statusCode": 200,
+  "responseTime": 4,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:06:29.959Z] INFO    [HTTP           ] POST /api/auth/register - 201 (75ms)
+{
+  "method": "POST",
+  "url": "/api/auth/register",
+  "statusCode": 201,
+  "responseTime": 75,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:06:34.007Z] INFO    [HTTP           ] POST /api/auth/login - 200 (60ms)
+{
+  "method": "POST",
+  "url": "/api/auth/login",
+  "statusCode": 200,
+  "responseTime": 60,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:07:03.238Z] INFO    [API_STATUS     ] Status das APIs solicitado
+[2025-09-30T19:07:03.239Z] INFO    [HTTP           ] GET /api-status - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/api-status",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:07:17.945Z] INFO    [HTTP           ] GET / - 200 (3ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 3,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:07:17.960Z] INFO    [HTTP           ] GET /assets/grapesjs-plugins-BosuxZz1.js - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/assets/grapesjs-plugins-BosuxZz1.js",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:07:17.962Z] INFO    [HTTP           ] GET /assets/index-C3CW_WEs.css - 200 (5ms)
+{
+  "method": "GET",
+  "url": "/assets/index-C3CW_WEs.css",
+  "statusCode": 200,
+  "responseTime": 5,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:07:17.966Z] INFO    [HTTP           ] GET /assets/index-B3HIdTGI.js - 200 (10ms)
+{
+  "method": "GET",
+  "url": "/assets/index-B3HIdTGI.js",
+  "statusCode": 200,
+  "responseTime": 10,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:07:55.701Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:07:59.014Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:07:59.019Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:07:59.020Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:07:59.020Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:07:59.020Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:07:59.020Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:07:59.023Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:08:04.473Z] INFO    [HTTP           ] GET / - 200 (6ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 6,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:08:04.482Z] INFO    [HTTP           ] GET /assets/grapesjs-plugins-BosuxZz1.js - 200 (3ms)
+{
+  "method": "GET",
+  "url": "/assets/grapesjs-plugins-BosuxZz1.js",
+  "statusCode": 200,
+  "responseTime": 3,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:08:04.484Z] INFO    [HTTP           ] GET /assets/index-C3CW_WEs.css - 200 (4ms)
+{
+  "method": "GET",
+  "url": "/assets/index-C3CW_WEs.css",
+  "statusCode": 200,
+  "responseTime": 4,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:08:04.488Z] INFO    [HTTP           ] GET /assets/index-B3HIdTGI.js - 200 (11ms)
+{
+  "method": "GET",
+  "url": "/assets/index-B3HIdTGI.js",
+  "statusCode": 200,
+  "responseTime": 11,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:13:38.771Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:13:45.389Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:13:45.399Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:13:45.399Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:13:45.399Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:13:45.399Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:13:45.399Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:13:45.402Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:14:18.543Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:14:32.149Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:14:55.351Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:15:17.173Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:16:13.318Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 12001
+[2025-09-30T19:16:13.325Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 12001
+[2025-09-30T19:16:13.326Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:16:13.326Z] INFO    [SERVER         ] 🔧 API: http://localhost:12001
+[2025-09-30T19:16:13.326Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:16:13.326Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:16:13.330Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:16:13.632Z] INFO    [HTTP           ] GET / - 200 (6ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 6,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:16:18.230Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:16:20.306Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:16:20.312Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:16:20.312Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:16:20.312Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:16:20.312Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:16:20.312Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:16:20.315Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:16:23.290Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:16:27.674Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:16:33.245Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:16:38.446Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:16:43.694Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:16:46.874Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:16:50.109Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:16:53.294Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:16:58.253Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:17:02.767Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:17:04.310Z] INFO    [HTTP           ] HEAD / - 200 (1ms)
+{
+  "method": "HEAD",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:17:09.920Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:17:13.447Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:17:18.002Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:17:18.007Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:17:18.008Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:17:18.008Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:17:18.008Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:17:18.008Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:17:18.010Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:17:25.518Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:17:34.081Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:17:41.718Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:17:47.791Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:17:49.141Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:17:54.185Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:00.604Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:05.604Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:12.481Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:21.271Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:24.446Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:27.625Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:30.798Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:33.975Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:37.143Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:40.309Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:43.480Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:46.659Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:49.827Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:18:57.479Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:19:12.814Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:19:21.116Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:19:26.591Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:19:32.269Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:19:34.976Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:19:34.982Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:19:34.982Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:19:34.982Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:19:34.982Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:19:34.982Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:19:34.985Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:19:35.446Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:19:38.801Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:19:43.154Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/server/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/server/public/index.html'",
+  "url": "/",
+  "method": "HEAD"
+}
+[2025-09-30T19:19:43.157Z] ERROR   [HTTP           ] HEAD / - 500 (6ms)
+{
+  "method": "HEAD",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 6,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:19:43.229Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:19:48.374Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:19:53.117Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:19:53.200Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:19:53.215Z] INFO    [HTTP           ] GET /assets/grapesjs-plugins-BosuxZz1.js - 200 (3ms)
+{
+  "method": "GET",
+  "url": "/assets/grapesjs-plugins-BosuxZz1.js",
+  "statusCode": 200,
+  "responseTime": 3,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:19:53.216Z] INFO    [HTTP           ] GET /assets/index-Bsoq0WEr.css - 200 (5ms)
+{
+  "method": "GET",
+  "url": "/assets/index-Bsoq0WEr.css",
+  "statusCode": 200,
+  "responseTime": 5,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:19:53.225Z] INFO    [HTTP           ] GET /assets/index-3QBnz1uL.js - 200 (15ms)
+{
+  "method": "GET",
+  "url": "/assets/index-3QBnz1uL.js",
+  "statusCode": 200,
+  "responseTime": 15,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:19:56.324Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:01.377Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:04.547Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:07.717Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:08.578Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:20:15.137Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:20:15.143Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:20:15.143Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:20:15.143Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:20:15.143Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:20:15.143Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:20:15.146Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:20:26.420Z] INFO    [HTTP           ] GET / - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:20:26.427Z] INFO    [HTTP           ] GET /assets/index-3QBnz1uL.js - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/assets/index-3QBnz1uL.js",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:20:26.428Z] INFO    [HTTP           ] GET /assets/index-Bsoq0WEr.css - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/assets/index-Bsoq0WEr.css",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:20:26.429Z] INFO    [HTTP           ] GET /assets/grapesjs-plugins-BosuxZz1.js - 304 (2ms)
+{
+  "method": "GET",
+  "url": "/assets/grapesjs-plugins-BosuxZz1.js",
+  "statusCode": 304,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:20:27.728Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:31.085Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:35.991Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:39.158Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:42.489Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:45.664Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:49.303Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:54.653Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:20:57.832Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:04.604Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:07.782Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:10.951Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:14.126Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:17.303Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:20.482Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:23.649Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:27.369Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:30.547Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:33.716Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:36.888Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:40.066Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:43.231Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:46.400Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:49.569Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:21:52.740Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:10.177Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:13.402Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:16.577Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:21.198Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:24.367Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:27.538Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:32.583Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:35.760Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:39.056Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:43.907Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:45.130Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:22:47.528Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:50.926Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:22:50.932Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:22:50.932Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:22:50.932Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:22:50.932Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:22:50.932Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:22:50.935Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:22:51.370Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:56.024Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:22:59.206Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:04.392Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:06.039Z] INFO    [HTTP           ] GET / - 304 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 304,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:23:06.046Z] INFO    [HTTP           ] GET /assets/index-3QBnz1uL.js - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/assets/index-3QBnz1uL.js",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:23:06.047Z] INFO    [HTTP           ] GET /assets/grapesjs-plugins-BosuxZz1.js - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/assets/grapesjs-plugins-BosuxZz1.js",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:23:06.048Z] INFO    [HTTP           ] GET /assets/index-Bsoq0WEr.css - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/assets/index-Bsoq0WEr.css",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:23:09.191Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:16.432Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:27.918Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:23:27.919Z] ERROR   [HTTP           ] GET / - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:31.159Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:23:31.160Z] ERROR   [HTTP           ] GET / - 500 (3ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 3,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:34.343Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:37.014Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:23:38.848Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:43.294Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:23:43.300Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:23:43.300Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:23:43.300Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:23:43.300Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:23:43.300Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:23:43.303Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:23:44.467Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:49.541Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:53.352Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:58.226Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:23:59.321Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:23:59.329Z] INFO    [HTTP           ] GET /assets/grapesjs-plugins-BosuxZz1.js - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/assets/grapesjs-plugins-BosuxZz1.js",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:23:59.331Z] INFO    [HTTP           ] GET /assets/index-Bsoq0WEr.css - 200 (3ms)
+{
+  "method": "GET",
+  "url": "/assets/index-Bsoq0WEr.css",
+  "statusCode": 200,
+  "responseTime": 3,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:23:59.335Z] INFO    [HTTP           ] GET /assets/index-3QBnz1uL.js - 200 (8ms)
+{
+  "method": "GET",
+  "url": "/assets/index-3QBnz1uL.js",
+  "statusCode": 200,
+  "responseTime": 8,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:24:01.414Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:04.590Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:07.761Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:10.940Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:14.123Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:17.707Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:20.896Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:24.072Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:27.245Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:30.424Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:34.325Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:40.345Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:43.541Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:46.728Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:50.572Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:53.746Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:24:56.976Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:00.158Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:03.397Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:06.703Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:25:06.704Z] ERROR   [HTTP           ] GET / - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:09.883Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:25:09.884Z] ERROR   [HTTP           ] GET / - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:15.155Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:25:15.156Z] ERROR   [HTTP           ] GET / - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:18.334Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:19.736Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:25:22.886Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:25.994Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:25:25.999Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:25:26.000Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:25:26.000Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:25:26.000Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:25:26.000Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:25:26.002Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:25:26.554Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:31.815Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:34.994Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:38.159Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:39.096Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:25:39.106Z] INFO    [HTTP           ] GET /assets/grapesjs-plugins-BosuxZz1.js - 200 (3ms)
+{
+  "method": "GET",
+  "url": "/assets/grapesjs-plugins-BosuxZz1.js",
+  "statusCode": 200,
+  "responseTime": 3,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:25:39.107Z] INFO    [HTTP           ] GET /assets/index-Bsoq0WEr.css - 200 (5ms)
+{
+  "method": "GET",
+  "url": "/assets/index-Bsoq0WEr.css",
+  "statusCode": 200,
+  "responseTime": 5,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:25:39.113Z] INFO    [HTTP           ] GET /assets/index-3QBnz1uL.js - 200 (10ms)
+{
+  "method": "GET",
+  "url": "/assets/index-3QBnz1uL.js",
+  "statusCode": 200,
+  "responseTime": 10,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:25:41.401Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:45.179Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:49.665Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:53.199Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:25:57.678Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:25:57.683Z] ERROR   [HTTP           ] GET / - 500 (7ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 7,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:00.862Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:26:00.863Z] ERROR   [HTTP           ] GET / - 500 (4ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 4,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:04.034Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:26:04.035Z] ERROR   [HTTP           ] GET / - 500 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:07.216Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:09.705Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:26:13.791Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:15.594Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:26:15.602Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:26:15.602Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:26:15.602Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:26:15.602Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:26:15.602Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:26:15.606Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:26:19.045Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:23.699Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:26.886Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:27.101Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:26:27.110Z] INFO    [HTTP           ] GET /assets/grapesjs-plugins-BosuxZz1.js - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/assets/grapesjs-plugins-BosuxZz1.js",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:26:27.113Z] INFO    [HTTP           ] GET /assets/index-Bsoq0WEr.css - 200 (4ms)
+{
+  "method": "GET",
+  "url": "/assets/index-Bsoq0WEr.css",
+  "statusCode": 200,
+  "responseTime": 4,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:26:27.120Z] INFO    [HTTP           ] GET /assets/index-3QBnz1uL.js - 200 (11ms)
+{
+  "method": "GET",
+  "url": "/assets/index-3QBnz1uL.js",
+  "statusCode": 200,
+  "responseTime": 11,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:26:32.583Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:35.755Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:40.606Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:26:40.607Z] ERROR   [HTTP           ] GET / - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:43.788Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:26:43.789Z] ERROR   [HTTP           ] GET / - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:48.872Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:26:48.873Z] ERROR   [HTTP           ] GET / - 500 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:52.045Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:26:55.077Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:26:58.042Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:01.243Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:01.600Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:27:01.606Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:27:01.606Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:27:01.606Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:27:01.606Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:27:01.606Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:27:01.609Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:27:06.513Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:09.682Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:12.856Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:13.766Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:27:13.774Z] INFO    [HTTP           ] GET /assets/grapesjs-plugins-BosuxZz1.js - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/assets/grapesjs-plugins-BosuxZz1.js",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:27:13.779Z] INFO    [HTTP           ] GET /assets/index-Bsoq0WEr.css - 200 (6ms)
+{
+  "method": "GET",
+  "url": "/assets/index-Bsoq0WEr.css",
+  "statusCode": 200,
+  "responseTime": 6,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:27:13.787Z] INFO    [HTTP           ] GET /assets/index-BLXbavwz.js - 200 (15ms)
+{
+  "method": "GET",
+  "url": "/assets/index-BLXbavwz.js",
+  "statusCode": 200,
+  "responseTime": 15,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:27:14.049Z] INFO    [HTTP           ] GET /assets/logo-C4bbqjzb.png - 200 (3ms)
+{
+  "method": "GET",
+  "url": "/assets/logo-C4bbqjzb.png",
+  "statusCode": 200,
+  "responseTime": 3,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:27:14.117Z] ERROR   [HTTP           ] GET /api/dashboard?timeRange=30d - 500 (73ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard?timeRange=30d",
+  "statusCode": 500,
+  "responseTime": 73,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.7103.25 Safari/537.36"
+}
+[2025-09-30T19:27:16.030Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:19.448Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:22.948Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:26.130Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:30.416Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:36.171Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:39.834Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:43.004Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:46.163Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:50.589Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:51.255Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:51.613Z] INFO    [HTTP           ] GET /assets/grapesjs-plugins-BosuxZz1.js - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/assets/grapesjs-plugins-BosuxZz1.js",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:51.614Z] INFO    [HTTP           ] GET /assets/index-Bsoq0WEr.css - 200 (3ms)
+{
+  "method": "GET",
+  "url": "/assets/index-Bsoq0WEr.css",
+  "statusCode": 200,
+  "responseTime": 3,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:52.103Z] INFO    [HTTP           ] GET /assets/index-BLXbavwz.js - 200 (492ms)
+{
+  "method": "GET",
+  "url": "/assets/index-BLXbavwz.js",
+  "statusCode": 200,
+  "responseTime": 492,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:53.089Z] ERROR   [HTTP           ] GET /api/dashboard?timeRange=30d - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard?timeRange=30d",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:53.237Z] INFO    [HTTP           ] GET /favicon.ico - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:53.238Z] INFO    [HTTP           ] GET /assets/logo-C4bbqjzb.png - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/assets/logo-C4bbqjzb.png",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:55.514Z] INFO    [HTTP           ] GET /api/campaigns - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/api/campaigns",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:55.665Z] INFO    [HTTP           ] GET /favicon.ico - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:56.992Z] INFO    [HTTP           ] GET /api/campaigns - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/api/campaigns",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:57.142Z] INFO    [HTTP           ] GET /favicon.ico - 304 (0ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:57.998Z] INFO    [HTTP           ] GET /api/campaigns - 304 (0ms)
+{
+  "method": "GET",
+  "url": "/api/campaigns",
+  "statusCode": 304,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:57.999Z] INFO    [HTTP           ] GET /api/creatives - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/api/creatives",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:58.149Z] INFO    [HTTP           ] GET /favicon.ico - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:59.219Z] INFO    [HTTP           ] GET /api/campaigns - 304 (0ms)
+{
+  "method": "GET",
+  "url": "/api/campaigns",
+  "statusCode": 304,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:59.221Z] INFO    [HTTP           ] GET /api/budgets - 200 (3ms)
+{
+  "method": "GET",
+  "url": "/api/budgets",
+  "statusCode": 200,
+  "responseTime": 3,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:27:59.222Z] INFO    [HTTP           ] GET /favicon.ico - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:00.824Z] INFO    [HTTP           ] GET /api/campaigns - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/api/campaigns",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:00.825Z] INFO    [HTTP           ] GET /api/landingpages - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/api/landingpages",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:00.974Z] INFO    [HTTP           ] GET /favicon.ico - 304 (0ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:03.809Z] INFO    [HTTP           ] GET /favicon.ico - 304 (0ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:06.875Z] INFO    [HTTP           ] GET /api/copies? - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/api/copies?",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:07.025Z] INFO    [HTTP           ] GET /favicon.ico - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:08.217Z] INFO    [HTTP           ] GET /api/campaigns - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/api/campaigns",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:08.219Z] ERROR   [HTTP           ] GET /api/dashboard?timeRange=30d - 500 (1ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard?timeRange=30d",
+  "statusCode": 500,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:08.366Z] INFO    [HTTP           ] GET /favicon.ico - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:09.564Z] INFO    [HTTP           ] GET /api/alerts - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/api/alerts",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:09.715Z] INFO    [HTTP           ] GET /favicon.ico - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:11.019Z] INFO    [HTTP           ] GET /api/whatsapp/status - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/api/whatsapp/status",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:11.169Z] INFO    [HTTP           ] GET /favicon.ico - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:11.319Z] INFO    [HTTP           ] GET /api/whatsapp/contacts - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/api/whatsapp/contacts",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:11.488Z] INFO    [HTTP           ] GET /api/whatsapp/contacts - 304 (0ms)
+{
+  "method": "GET",
+  "url": "/api/whatsapp/contacts",
+  "statusCode": 304,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:11.653Z] INFO    [HTTP           ] GET /api/whatsapp/contacts - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/api/whatsapp/contacts",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:13.256Z] INFO    [HTTP           ] GET /favicon.ico - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:14.935Z] ERROR   [HTTP           ] GET /api/dashboard?timeRange=30d - 500 (1ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard?timeRange=30d",
+  "statusCode": 500,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:14.936Z] INFO    [HTTP           ] GET /api/campaigns - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/api/campaigns",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:14.936Z] INFO    [HTTP           ] GET /favicon.ico - 304 (0ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:17.551Z] INFO    [HTTP           ] GET /api/alerts - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/api/alerts",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:17.699Z] INFO    [HTTP           ] GET /favicon.ico - 304 (0ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:18.295Z] ERROR   [HTTP           ] GET /api/dashboard?timeRange=30d - 500 (1ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard?timeRange=30d",
+  "statusCode": 500,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:18.296Z] INFO    [HTTP           ] GET /favicon.ico - 304 (2ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:19.560Z] INFO    [HTTP           ] GET /favicon.ico - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:27.088Z] ERROR   [HTTP           ] GET /api/dashboard?timeRange=30d - 500 (1ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard?timeRange=30d",
+  "statusCode": 500,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:27.239Z] INFO    [HTTP           ] GET /favicon.ico - 304 (1ms)
+{
+  "method": "GET",
+  "url": "/favicon.ico",
+  "statusCode": 304,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:29.411Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:34.800Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:39.040Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:43.218Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:46.391Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:49.552Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:28:53.708Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:29:01.147Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:29:11.233Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:29:15.741Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:29:27.421Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:29:27.422Z] ERROR   [HTTP           ] GET / - 500 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:29:28.972Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:29:28.973Z] ERROR   [HTTP           ] GET / - 500 (4ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 4,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:29:37.272Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:29:42.279Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:29:43.660Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:29:43.665Z] SUCCESS [STARTUP        ] [SERVER] Servidor MKT2 Local iniciado on port 3001
+[2025-09-30T19:29:43.665Z] INFO    [SERVER         ] 📊 Dashboard: http://localhost:3000
+[2025-09-30T19:29:43.665Z] INFO    [SERVER         ] 🔧 API: http://localhost:3001
+[2025-09-30T19:29:43.666Z] INFO    [SERVER         ] 📝 Logs: logs/app.log
+[2025-09-30T19:29:43.666Z] INFO    [SERVER         ] 🗃️  Database: Excel (local)
+[2025-09-30T19:29:43.668Z] INFO    [CRON           ] Serviço de Cron inicializado
+[2025-09-30T19:29:50.996Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:30:15.622Z] ERROR   [HTTP           ] GET /api/dashboard - 500 (92ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard",
+  "statusCode": 500,
+  "responseTime": 92,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:30:19.768Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:30:25.349Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:30:30.988Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:30:34.163Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:30:39.769Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:00.875Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:31:00.876Z] ERROR   [HTTP           ] GET / - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:04.039Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:31:04.040Z] ERROR   [HTTP           ] GET / - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:07.206Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:10.371Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:15.391Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:17.296Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:31:19.689Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:22.526Z] ERROR   [HTTP           ] GET /api/dashboard - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:31:27.643Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:32.469Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:36.976Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:40.138Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:43.318Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:48.505Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:51.674Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:54.832Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:31:59.787Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:31:59.788Z] ERROR   [HTTP           ] GET / - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:02.956Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:32:02.960Z] ERROR   [HTTP           ] GET / - 500 (8ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 8,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:05.952Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:32:05.956Z] ERROR   [HTTP           ] GET / - 500 (5ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 5,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:09.125Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:13.744Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:18.260Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:21.186Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:32:21.703Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:26.878Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:30.046Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:33.704Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:36.865Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:40.031Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:43.202Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:47.915Z] INFO    [HTTP           ] GET / - 200 (4ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 4,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:49.382Z] ERROR   [HTTP           ] GET /api/dashboard - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:32:53.673Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:32:56.904Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:00.060Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:03.977Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:07.142Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:10.311Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:13.481Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:16.770Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:19.934Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:23.096Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:26.269Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:29.435Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:34.573Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:37.732Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:44.232Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:48.293Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:51.462Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:54.629Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:33:57.796Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:00.956Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:04.592Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:07.872Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:12.275Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:15.439Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:18.173Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:21.335Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:25.922Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:34:25.922Z] ERROR   [HTTP           ] GET / - 500 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:29.255Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:34:29.256Z] ERROR   [HTTP           ] GET / - 500 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:32.423Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:34:32.425Z] ERROR   [HTTP           ] GET / - 500 (5ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 5,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:37.598Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:40.769Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:44.357Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:47.758Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:34:49.226Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:53.273Z] ERROR   [HTTP           ] GET /api/dashboard - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:34:54.383Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:34:57.541Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:03.144Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:08.201Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:10.537Z] ERROR   [HTTP           ] GET /api/dashboard - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "curl/7.88.1"
+}
+[2025-09-30T19:35:12.816Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:18.594Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:21.769Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:28.700Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:33.075Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:38.245Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:41.403Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:44.567Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:47.729Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:52.933Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:35:57.505Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:02.897Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:08.931Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:12.412Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:17.194Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:20.353Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:23.509Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:29.289Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:35.103Z] INFO    [HTTP           ] GET / - 200 (0ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:43.266Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:48.510Z] INFO    [HTTP           ] GET / - 200 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:50.052Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:53.220Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:56.554Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:36:59.720Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:37:04.934Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:37:10.584Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:37:16.423Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:37:16.424Z] ERROR   [HTTP           ] GET / - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:37:20.961Z] ERROR   [EXPRESS        ] Erro não tratado: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'
+{
+  "stack": "Error: ENOENT: no such file or directory, stat '/workspace/project/mkt2/dist/public/index.html'",
+  "url": "/",
+  "method": "GET"
+}
+[2025-09-30T19:37:20.962Z] ERROR   [HTTP           ] GET / - 500 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 500,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:37:24.121Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:37:27.282Z] INFO    [HTTP           ] GET / - 200 (1ms)
+{
+  "method": "GET",
+  "url": "/",
+  "statusCode": 200,
+  "responseTime": 1,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+}
+[2025-09-30T19:37:27.997Z] INFO    [SHUTDOWN       ] [SERVER] Recebido SIGTERM, encerrando servidor...
+[2025-09-30T19:37:34.105Z] SUCCESS [STARTUP        ] [SERVER] Iniciando MKT2 Local Server on port 3001
+[2025-09-30T19:37:40.881Z] ERROR   [HTTP           ] GET /api/dashboard - 500 (2ms)
+{
+  "method": "GET",
+  "url": "/api/dashboard",
+  "statusCode": 500,
+  "responseTime": 2,
+  "userAgent": "curl/7.88.1"
+}
